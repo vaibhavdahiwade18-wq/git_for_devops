@@ -1,6 +1,6 @@
 def my_function():
 
-    a = 20
+    a = 30
     return a
 
 
