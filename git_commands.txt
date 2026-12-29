@@ -1,0 +1,30 @@
+  4 git status                                                                                                   
+   5 git add .\testing.py                                                                                         
+   6 git status                                                                                                   
+   7 git status                                                                                                   
+   8 git commit -m "added testing file"                                                                           
+   9 Omit --global                                                                                                
+  10 git commit -m "added testing file"                                                                           
+  11 git status                                                                                                   
+  12 rm .\testing.py                                                                                              
+  13 git status                                                                                                   
+  14 git restore testing.py                                                                                       
+  15 git status                                                                                                   
+  16 git status                                                                                                   
+  17 ls -lrth                                                                                                     
+  18 git add .\testing.py                                                                                         
+  19 git status                                                                                                   
+  20 git status                                                                                                   
+  21 git status       
+     20  git rm --cached testing.py
+   21  git status
+   22  git add testing.py
+   23  git status
+   24  pwd
+   25  ls -lrth
+   26  git commit -m "added testing files"
+   27   git config --global user.email "vaibhavdahiwade18@gmail.com"
+   28   git config --global user.name "Vaibhav D"
+   29  Omit --global
+   30  omit --global
+
